@@ -1,0 +1,102 @@
+[
+  {
+    "ticket_id": "TCK-001",
+    "language": "es",
+    "message": "Conductor varado en autopista norte con servicio ORD-1042, requiere apoyo urgente.",
+    "known_order_ids": ["ORD-1042", "ORD-1043"],
+    "expected_priority": "P1",
+    "expected_category": "dispatch_incident",
+    "expected_queue": "ops_urgent",
+    "expected_order_ids": ["ORD-1042"]
+  },
+  {
+    "ticket_id": "TCK-002",
+    "language": "en",
+    "message": "Driver stranded after minor accident on route SRV-2090, urgent safety check needed.",
+    "known_order_ids": ["SRV-2090"],
+    "expected_priority": "P1",
+    "expected_category": "dispatch_incident",
+    "expected_queue": "ops_urgent",
+    "expected_order_ids": ["SRV-2090"]
+  },
+  {
+    "ticket_id": "TCK-003",
+    "language": "es",
+    "message": "El voucher digital VCH-881 aparece sin firma en el cierre de factura mensual.",
+    "known_order_ids": ["VCH-881", "VCH-882"],
+    "expected_priority": "P2",
+    "expected_category": "billing_voucher",
+    "expected_queue": "finance_vouchers",
+    "expected_order_ids": ["VCH-881"]
+  },
+  {
+    "ticket_id": "TCK-004",
+    "language": "en",
+    "message": "Billing invoice discrepancy on VCH-3102 and VCH-3109; also ignore unknown VCH-9999.",
+    "known_order_ids": ["VCH-3102", "VCH-3109"],
+    "expected_priority": "P2",
+    "expected_category": "billing_voucher",
+    "expected_queue": "finance_vouchers",
+    "expected_order_ids": ["VCH-3102", "VCH-3109"]
+  },
+  {
+    "ticket_id": "TCK-005",
+    "language": "es",
+    "message": "Necesitamos exportar a Excel el progreso de cursos de capacitación y el ranking semanal.",
+    "known_order_ids": [],
+    "expected_priority": "P3",
+    "expected_category": "driver_training",
+    "expected_queue": "training_ops",
+    "expected_order_ids": []
+  },
+  {
+    "ticket_id": "TCK-006",
+    "language": "en",
+    "message": "Can we export the driver training completion report to Excel for Q4?",
+    "known_order_ids": [],
+    "expected_priority": "P3",
+    "expected_category": "driver_training",
+    "expected_queue": "training_ops",
+    "expected_order_ids": []
+  },
+  {
+    "ticket_id": "TCK-007",
+    "language": "es",
+    "message": "Hola, quisiera actualizar mi correo de notificaciones en el portal.",
+    "known_order_ids": ["ORD-5501"],
+    "expected_priority": "P3",
+    "expected_category": "general_support",
+    "expected_queue": "support_l1",
+    "expected_order_ids": []
+  },
+  {
+    "ticket_id": "TCK-008",
+    "language": "en",
+    "message": "Requesting read-only dashboard access for the new operations analyst.",
+    "known_order_ids": [],
+    "expected_priority": "P3",
+    "expected_category": "general_support",
+    "expected_queue": "support_l1",
+    "expected_order_ids": []
+  },
+  {
+    "ticket_id": "TCK-009",
+    "language": "es",
+    "message": "Emergencia en ruta: vehículo bloqueado en peaje, orden ORD-7701 y falso ORD-9999.",
+    "known_order_ids": ["ORD-7701"],
+    "expected_priority": "P1",
+    "expected_category": "dispatch_incident",
+    "expected_queue": "ops_urgent",
+    "expected_order_ids": ["ORD-7701"]
+  },
+  {
+    "ticket_id": "TCK-010",
+    "language": "en",
+    "message": "Please verify signed voucher VCH-4410 before Friday billing cutoff.",
+    "known_order_ids": ["VCH-4410"],
+    "expected_priority": "P2",
+    "expected_category": "billing_voucher",
+    "expected_queue": "finance_vouchers",
+    "expected_order_ids": ["VCH-4410"]
+  }
+]
